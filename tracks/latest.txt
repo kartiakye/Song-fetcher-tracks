@@ -1,90 +1,79 @@
-# date: 2026-12-21T06:20:37.265446+00:00
-# playlist_id: 37i9dQZF1DXcF6B6QPhFDv
-# cycle: 2
-# tracks: 85
-
-ACES - Fall Out Boy
-Welcome 2 The Real World - South Arcade
-PROTOTYPE - Bring Me The Horizon, Sega Bodega, Sonic 4 Soundtrack
-Metamorphosis - Cassyette
-Why Don’t You Say So (feat. Avery Anna) - Dexter and The Moonrocks, Avery Anna
-Warning Sound - mercury
-Marianne - Fontaines D.C.
-Make It Easy - Cage The Elephant
-SELF AFFIRMATIONS - Winona Fighter
-Shadows - bby
-Dogfight - Carrie Okay, salem ilese, Alna, LØLØ
-Cold - Dead Poet Society
-Bite My Tongue - The Warning
-Vinegar - Beach Bunny
-Lonely in the Future - The Strokes
-Wish Upon You - Florence Road
-Rose - Kings of Leon
-Black Daffodils - The Distillers
-Waiting Room - Overgrown
-Hound - Julien Baker
-Love Psychosis - Jutes
-I don’t want to fall in love - Amira Elfeky
-We Might as Well Be Strangers (ft. Wednesday) - Weezer, Wednesday
-Tear It Down - Greta Van Fleet
-Hysteria - Destroy Boys
-easy rider - untitled (halo)
-Bleak - Esmeralda Road
-Gasoline - Cigarettes @ Sunset
-Paranoia - Porch Light
-Never Let Go - In Color
-Closer - The Linda Lindas, Hayley Williams
-Living Hell - The Paradox
-MOLLY - Ecca Vandal
-My Future Prediction - The Funeral Portrait
-Voir Dire - Die Spitz
-Write Me A Letter - beabadoobee
-Stolen From Each Other - Nova Charisma
-lamb (feat. Kellin Quinn) - Julia Wolf, Kellin Quinn
-SO COOL - Stand Atlantic
-Freakin’ Out - Dexter and The Moonrocks
-Mourning - Spiritbox
-Bounce - Ando San, Fred Durst
-Make It Out - Showing Teeth
-If The Sun Burns Out Tonight - VALORANT, Grabbitz, Oli Sykes, Courtney LaPlante
-IM DONE x28 - Alemeda
-Escape From Steeltown - Death From Above 1979
-Where The Goth Girls At? - Queens of the Stone Age
-Call It What You Want - Fat Dog
-Earthquakes - Niis
-Smoking In Bed - The Bends
-Red Car - Slow Pulp
-Take Me As I Am - Tooth
-#5 - Nothing But Thieves
-Play Dumb - Awning
-Coming Home - Dogpark
-Glowing Buzz - Girl Tones
-IN LOVING MEMORY - VANITY
-haunted - unpeople
-Ribbon Factory - Madra Salach
-Be Happy - Keo
-Dare Me - DIIV
-Ember - Iceage
-The Intersection - Radio Free Alice
-Don't Talk to Me Until I've Had My Abortion - Lambrini Girls
-CALLUS - Liily
-Lipstick - Appleseed
-Wheel - Narrow Head
-Dainty Flower Song - Holidays in United States
-Punched In The Head - Cowboy Hunters
-I Spend My Time Crying - Twisted Teens
-You Feel Me - Rainbow Kitten Surprise
-Stone Fruit - Blondshell
-I Believe In You - Heathers
-Clouds - THEATRE
-Tourniquet - Bleech 9:3
-The Scene is Changing - Baby Wave
-reaching for you - Midrift
-time loop at hot slit - PISS
-Blue Hour - One Step Closer
-human props - Static Dress
-I DON'T WANNA SAY GOODBYE - Haywire 617, Nothing
-milkweed butterfly - smush
-Sit With - HEADSEND
-Sundial - wakelee
-Backseat - breakkaway
+Aaj Ki Raat (From "Stree 2") - Sachin-Jigar, Madhubanti Bagchi, Divya Kumar, Amitabh Bhattacharya
+Taras - From "Munjya" - Sachin-Jigar, Jasmine Sandlas, Amitabh Bhattacharya
+Aayi Nai (From "Stree 2") - Amitabh Bhattacharya, Sachin-Jigar, Pawan Singh, Simran Choudhary
+Banger - Badshah, Hiten, Sharvi Yadav
+Dilbar Ki Aankhon Ka (From "Thamma") [Feat. Nora Fatehi] - Sachin-Jigar, Rashmeet Kaur, Jigar Saraiya, Amitabh Bhattacharya
+Old Money - Khasa Aala Chahar, Manya Yadav
+Mahiya - Badshah, Shreya Ghoshal, Hiten
+Full Set - Dhanda Nyoliwala, Xvir Grewal
+Dhurandhar - Title Track - Shashwat Sachdev, Hanumankind, Jasmine Sandlas, Sudhir Yaduvanshi, Charanjit Ahuja, Muhammad Sadiq, Ranjit Kaur, Babu Singh Maan
+Ranjha - Diljit Dosanjh, Sia, David Guetta
+Mere Mehboob (From "Vicky Vidya Ka Woh Wala Video") - Sachin-Jigar, Shilpa Rao, Sachet Tandon, Priya Saraiya
+Kamariya - Aastha Gill, Sachin Sanghvi, Jigar Saraiya, Divya Kumar
+Chikni Chameli - Ajay-Atul, Shreya Ghoshal
+Teri Ore - Pritam, Rahat Fateh Ali Khan, Shreya Ghoshal, Mayur Puri
+Shararat - Shashwat Sachdev, Madhubanti Bagchi, Jasmine Sandlas
+Andaaz e Karam - Madhur Sharma, Moin, ER
+Uyi Amma - From "Azaad" - Amit Trivedi, Madhubanti Bagchi, Amitabh Bhattacharya
+London Thumakda (From "Queen") - Labh Janjua, Sonu Kakkar, Neha Kakkar
+O Rangrez - Shankar-Ehsaan-Loy, Shreya Ghoshal, Javed Bashir, Yusuf Mohammed, Vajid Ali
+AANKH - Sunidhi Chauhan, Rusha & Blizza
+Starboy - The Weeknd, Daft Punk
+Kala Chashma - Prem & Hardeep, Amar Arshi, Badshah, Neha Kakkar, Indeep Bakshi, Amrik Singh
+Sunny Sunny - Yo Yo Honey Singh, Neha Kakkar
+FA9LA - Flipperachi
+High Heels Te Nachche - Meet Bros., Yo Yo Honey Singh, Jaz Dhami, Aditi Singh Sharma, Kumaar
+Pyaar Hota Kayi Baar Hai (From "Tu Jhoothi Main Makkaar") - Pritam, Arijit Singh, Amitabh Bhattacharya, Charan
+Baby Doll (From "Ragini Mms 2") - Meet Bros Anjjan, Kanika Kapoor
+Make Some Noise For The Desi Boyz - Pritam, KK, Bob
+What Jhumka ? (From "Rocky Aur Rani Kii Prem Kahaani") - Pritam, Arijit Singh, Jonita Gandhi, Ranveer Singh, Madan Mohan, Amitabh Bhattacharya
+KALYANI (with Shreya Ghoshal) - Remix - ARJN, KDS, FIFTY4, Shreya Ghoshal
+Dilliwaali Girlfriend - Pritam, Arijit Singh, Sunidhi Chauhan, Kumaar
+Bom Diggy Diggy - Zack Knight, Jasmin Walia
+Illegal Weapon 2.0 (From "Street Dancer 3D") - Jasmine Sandlas, Garry Sandhu
+Dil Chori - Yo Yo Honey Singh, Simar Kaur, Ishers, Anand Raj Anand, Singhsta, Shera, Sham Balkar
+Kar Gayi Chull - Badshah, Amaal Mallik, Fazilpuria, Sukriti Kakar, Neha Kakkar
+High Rated Gabru - Guru Randhawa
+Nashe Si Chadh Gayi - Vishal-Shekhar, Arijit Singh, Caralisa Monteiro, Jaideep Sahni
+Chammak Challo - Vishal-Shekhar, Akon, Hamsika Iyer, Vishal Dadlani, Niranjan Iyengar
+Psycho Saiyaan (From "Saaho") - Sachet Tandon, Dhvani Bhanushali, Tanishk Bagchi
+Urvashi - Yo Yo Honey Singh
+Coca Cola (From "Luka Chuppi") - Tony Kakkar, Neha Kakkar, Young Desi, Tanishk Bagchi
+Subha Hone Na De - Pritam, Mika Singh, Shefali Alvares
+Ainvayi Ainvayi - Salim–Sulaiman, Salim Merchant, Sunidhi Chauhan, Amitabh Bhattacharya
+Choli Ke Peeche (From "Crew") - Diljit Dosanjh, Alka Yagnik, Ila Arun, IP Singh, Akshay & IP
+Besharmi Ki Height - Benny Dayal, Shalmali Kholgade
+Jugnu - Badshah, Nikhita Gandhi
+One Of The Girls (with JENNIE, Lily Rose Depp) - The Weeknd, JENNIE, Lily-Rose Depp
+Tere Pyaar Mein - Pritam, Arijit Singh, Amitabh Bhattacharya, Nikhita Gandhi
+Dilbar (From "Satyameva Jayate") - Neha Kakkar, Dhvani Bhanushali, Ikka, Tanishk Bagchi
+Saturday Saturday - Shaarib Toshi, Badshah, Indeep Bakshi, Akriti Kakar
+Sooraj Dooba Hain (From "Roy") - Arijit Singh, Aditi Singh Sharma
+Dilliwaali Girlfriend - Arijit Singh, Sunidhi Chauhan
+Diamond Ka Koka - Raj Mawar, Komal Chaudhary, Sweta Chauhan, Mannu Pahari
+God’s Favorite (feat. Sultaan) - Jordan Sandhu, Sultaan, Kaptaan, Avvy Sra
+Your Eyes - A MINXR
+Banda Bamb - Jordan Sandhu, Gur Sidhu, Kaptaan
+Gulabi Aankhen - Sanam
+YEDA YUNG - YUNG DSA, Year Down
+Voicenote - Hrjs, Saaheal, Sparsh Dangwal
+Majboor - Daaku
+Filam - Duryodhan Rana, Jaiveer Thakur, Prodbysoundscape
+Chann (Ranjha Jogiya [From "Udta Teer"]) - Sachin-Jigar, Arijit Singh, Amitabh Bhattacharya
+Aarzu - Noor, Khan, Madhurxo
+Ji Ji Re Ji - From "Eetha" - Ajay-Atul, Ajay Gogavale, Shreya Ghoshal, Amitabh Bhattacharya
+Majaal - Tehseen, Joshwa Javaid
+Paaro - Aditya Rikhari
+Cha Cha Cha (From "Party Animals") - Junior, Sahil Vishwakarma
+Never Left - Shubh
+Power - Harsh Mudgil, Swara Verma
+Laila Majnu - Junaid Ahmed, Faheem Abdullah, Taha Yaseen Shah
+Mirch Masala - From "Eetha" - Ajay-Atul, Shreya Ghoshal, Madhura Datar, Amitabh Bhattacharya
+Tedi Medi - Sumit Parta
+Jaan 'Nisaar - Amit Trivedi, Arijit Singh
+Chaap Tilak - From "Dark 7 White" - Sargam Jassu, Nakash Aziz
+Paro - Aditya Rikhari, UNPLG'd
+Toota Jo Kabhi Tara - Sumedha Karmahe, Atif Aslam
+Jattan Deya Mundeya - HUSTINDER, Khara, Daddy Beats
+Vailiyaan de Sardaar - From "Avengers: Doomsday”/Hindi Single Version - Shashwat Sachdev, Jasmine Sandlas, Token, Ellisar
+I Met Her Again - Maan Panu, tav
