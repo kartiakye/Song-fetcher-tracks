@@ -1,40 +1,376 @@
-Guzarish - A.R. Rahman, Javed Ali, Prasoon Joshi
-Chammak Challo - Vishal-Shekhar, Akon, Hamsika Iyer, Vishal Dadlani, Niranjan Iyengar
-Tujh Mein Rab Dikhta Hai - Salim–Sulaiman, Roop Kumar Rathod, Jaideep Sahni
-Kal Ho Naa Ho - Shankar-Ehsaan-Loy, Sonu Nigam
-Suraj Hua Maddham - Sandesh Shandilya, Sonu Nigam, Alka Yagnik
-Ladki Badi Anjani Hai - Jatin-Lalit, Kumar Sanu, Alka Yagnik
-Yeh Ladka Hai Allah - Jatin-Lalit, Udit Narayan, Alka Yagnik
-Kuch To Hua Hai - Shankar-Ehsaan-Loy, Alka Yagnik, Shaan
+Kabhi Kabhi Aditi - Rashid Ali
+Gulabi - Sachin-Jigar, Jigar Saraiya, Priya Saraiya, Jaideep Sahni
+Raabta - Pritam, Arijit Singh
+Main Rahoon Ya Na Rahoon - Amaal Mallik, Armaan Malik, Rashmi Virag
+Maana Ke Hum Yaar Nahin - Sachin-Jigar, Parineeti Chopra, Kausar Munir
+Yahin Hoon Main - Rochak Kohli, Ayushmann Khurrana
+Kaun Tujhe (From "M.S.Dhoni - The Untold Story") - Palak Muchhal
+Kaabil Hoon (From "Kaabil") - Jubin Nautiyal, Palak Muchhal
+Galliyan (From "Ek Villain") - Ankit Tiwari
+Humsafar (From "Badrinath Ki Dulhania") - Akhil Sachdeva, Mansheel Gujral
+Mera Mann Kehne Laga - Falak Shabbir
+Abhi Kuch Dino Se - Pritam, Mohit Chauhan
+Tumse Hi Tumse - Vishal-Shekhar, Shekhar Ravjiani, Caralisa Monteiro
+Tune Jo Na Kaha - Pritam, Mohit Chauhan, Sandeep Shrivastava
+Dil Kyun Yeh Mera - KK
+Adhoore - Vishal-Shekhar, Vishal Dadlani, Alyssa Mendonsa
+Dooriyan Hain Zaroori - Vishal-Shekhar, Monica Dogra, Vishal Dadlani
+Hairat - Vishal-Shekhar, Lucky Ali
+Jab Mila Tu - Vishal-Shekhar, Vishal Dadlani
+Matargashti - Mohit Chauhan
+Tum Hi Ho Bandhu - Pritam, Neeraj Shridhar, Kavita Seth, Irshad Kamil
+Ala Barfi - Pritam, Mohit Chauhan
+Bezubaan - Sachin-Jigar, Mohit Chauhan, Priya Saraiya, Deane Sequeira, Tanvi Shah, Mayur Puri
+Tu Jo Hain (From "Mr. X") - Ankit Tiwari
+Phir Se Ud Chala - Mohit Chauhan
+Socha Hai - Farhan Akhtar
+Dil Dhadakne Do - Joi Barua, Suraj Jagan
+Ek Main Aur Ekk Tu - Benny Dayal, Anushka Manchanda
+Shuddh Desi Romance - Sachin-Jigar, Benny Dayal, Shalmali Kholgade, Jaideep Sahni
+Choomantar - Sohail Sen, Benny Dayal, Aditi Singh Sharma, Irshad Kamil
+Nazrein Milaana Nazrein Churaana - Benny Dayal, Satish Chakravarthy, Sayonara, Darshana, Svetha, Bhargavi Pillai, Chandralekha Annupamaa
+Roobaroo - A.R. Rahman, Naresh Iyer
+Pehli Baar - Sukriti Kakar, Siddharth Mahadevan
+Buddhu Sa Mann - Amaal Mallik, Armaan Malik, Abhiruchi Chand
+Main Hoon Hero Tera (Armaan Malik Version) - Armaan Malik
+Anjaana Anjaani Ki Kahani - Vishal-Shekhar, Nikhil D'Souza, Monali Thakur
+Jiyein Kyun - Pritam, Papon
+Tum Ho - Mohit Chauhan, Suzanne D'Mello
+Kahin To - Rashid Ali, Vasundhara Das
+Kaise Mujhe - Benny Dayal, Shreya Ghoshal
+Saware (From "Phantom") - Pritam, Arijit Singh, Amitabh Bhattacharya
+Jee Le Zaraa - Vishal Dadlani, Ram Sampath, Javed Akhtar
+Kya Mujhe Pyar Hai - Pritam, KK, Neelesh Misra
+Tose Naina (From "Mickey Virus) - Arijit Singh
+Tere Bin Nahi Laage (Male Version) - Uzair Jaswal, Amaal Mallik, Kumaar
+Meet - Arijit Singh
+Main Tumhara - A.R. Rahman, Jonita Gandhi, Hriday Gattani
+Duaa (From "Shanghai") - Nandini Srikar, Arijit Singh
+Uska Hi Banana (From "1920 Evil Returns") - Arijit Singh
+Main Dhoondne Ko Zamaane Mein (From "Heartless") - Arijit Singh
+Mujh Mein Tu - Keerthi Sagathia
+Abhi Abhi - KK
+Khudaya Ve - Salim Merchant
+Tere Bin - Pritam, Sonu Nigam
+Shayad - Pritam, Arijit Singh
+Khairiyat - Pritam, Arijit Singh
+Darasal (From "Raabta") - Atif Aslam, Jam8
+Aa Jao Meri Tamanna - Javed Ali, Jojo Nathaniel, Pritam
+Ek Din Teri Raahon - Javed Ali, Pritam
+Tu Hi Meri Shab Hai - KK
+Zara Sa - Pritam, KK, Sayeed Quadri
+Tu Hi Haqeeqat - Pritam, Javed Ali, Irshan Ashraf, Shadab, Sayeed Quadri
+Hale Dil - Harshit Saxena, Sayeed Quadri
+Dil Ibaadat - Pritam, KK, Sayeed Quadri
+Mat Aazma Re - Pritam, KK, Sayeed Quadri
+Jo Tere Sang - Jeet Gannguli, Mustafa Zahid, Sayeed Quadri
+Tu Zaroori (From "Zid") - Shaarib Toshi, Sunidhi Chauhan, Sharib Sabri
+Mareez - E - Ishq - Shaarib Toshi, Arijit Singh
+Baatein Ye Kabhi Na (From "Khamoshiyan") - Male - Jeet Gannguli, Arijit Singh, Sayeed Quadri
+Sanam Teri Kasam (From "Sanam Teri Kasam") - Ankit Tiwari, Palak Muchhal
+Ijazat (From "One Night Stand") - Meet Bros., Arijit Singh
+Tu Jaane Na - Pritam, Atif Aslam
+Tera Hone Laga Hoon - Pritam, Atif Aslam, Alisha Chinai
+Jashn-E-Bahaaraa - A.R. Rahman, Javed Ali
+Guzarish (From "Ghajini") - Javed Ali
+Saudebazi (Encore) - Pritam, Javed Ali
+Tum Tak (From "Raanjhanaa") - A.R. Rahman, Javed Ali, KIRTI SAGATHIA, Pooja AV
+Te Amo (Duet) - Pritam, Ash King, Sunidhi Chauhan
+Tum Mile - Pritam, Neeraj Shridhar
+Mann Mera (From "Table No. 21") - Gajendra Verma
+Tujhe Bhula Diya - Vishal-Shekhar, Mohit Chauhan, Shekhar Ravjiani, Shruti Pathak
+Banjaara (From "Ek Villain") - Mohammed Irfan
+Phir Mohabbat (From "Murder 2") - Mohammed Irfan, Arijit Singh, Saim Bhat
+Sanam Re - Mithoon, Arijit Singh
+Mujhko Barsaat Bana Lo - Armaan Malik, Rashmi Virag, Jeet Gannguli
+Enna Sona - A.R. Rahman, Arijit Singh
+Meherbaan - Vishal-Shekhar, Ash King, Shilpa Rao, Shekhar Ravjiani
+Bol Do Na Zara (From "Azhar") - Armaan Malik
+Main Agar - Pritam, Atif Aslam
+Sajdaa - Shankar-Ehsaan-Loy, Rahat Fateh Ali Khan, Shankar Mahadevan, Richa Sharma
+Tere Bina - A.R. Rahman, Chinmayi, Murtuza Khan, Qadir Khan
+Kehna Hi Kya - From "Bombay" - K. S. Chithra
+Mora Piya (From "Raajneeti") - Aadesh Shrivastava, Shashi, Rosalie Nicholson
+Pani Da Rang (Male) - Ayushmann Khurrana
+Gerua (From "Dilwale") - Pritam, Arijit Singh, Antara Mitra
+Jab Se Tere Naina - Monty Sharma, Shaan
+Ae Kash Ke Hum - Jatin-Lalit, Kumar Sanu
+Tum Se Hi - Pritam, Mohit Chauhan, Irshad Kamil
+Mere Sohneya (From "Kabir Singh") - Sachet Tandon, Parampara Tandon, Sachet-Parampara
+Tera Zikr - Darshan Raval
+Kabira - Pritam, Tochi Raina, Rekha Bhardwaj, Amitabh Bhattacharya
+Sunn Raha Hai - Ankit Tiwari, Sandeep Nath
+Mar Jawaan - Shruti Pathak, Salim Merchant
 Main Yahaan Hoon - Madan Mohan, Udit Narayan, Javed Akhtar
-Chand Sifarish - Jatin-Lalit, Shaan, Kailash Kher, Prasoon Joshi
-Deewana Hai Dekho - Sandesh Shandilya, Alka Yagnik, Sonu Nigam, Kareena Kapoor
-Kabhi Alvida Naa Kehna - Shankar-Ehsaan-Loy, Sonu Nigam, Alka Yagnik
-Kuch Kuch Hota Hai - Jatin-Lalit, Udit Narayan, Alka Yagnik
-Koi Mil Gaya - Udit Narayan, Chitra, Ibrahim Ashq
-Pyaar Ki Ek Kahani - Sonu Nigam, Shreya Ghoshal
-Koi Mil Gaya - Jatin-Lalit, Kavita Krishnamurthy, Udit Narayan, Alka Yagnik
-Jaane Kyon Log Pyar - Udit Narayan, Alka Yagnik
-O O Jaane Jaana - Kamaal Khan
-Yun Hi Chala Chal - Udit Narayan, Hariharan, Kailash Kher
-Dil To Pagal Hai - Uttam Singh, Lata Mangeshkar, Udit Narayan, Anand Bakshi
-Is Deewane Ladke Ko - Jatin-Lalit, Aamir Khan, Alka Yagnik, Sameer Anjaan
-Main Agar Kahoon - Sonu Nigam, Shreya Ghoshal, Vishal-Shekhar, Javed Akhtar
-Humko Humise Chura Lo - Jatin-Lalit, Lata Mangeshkar, Udit Narayan, Anand Bakshi
-Tumhi Dekho Naa - Shankar-Ehsaan-Loy, Sonu Nigam, Alka Yagnik
-Andekhi Anjaani - Rahul Sharma, Lata Mangeshkar, Udit Narayan, Anand Bakshi
-Ho Gaya Hai Tujhko To Pyar Sajna - Lata Mangeshkar, Udit Narayan
-Neend Churayee Meri - Anu Malik, Kumar Sanu, Udit Narayan, Alka Yagnik, Kavita Krishnamurthy
-Aankhein Khuli - Jatin-Lalit, Lata Mangeshkar, Udit Narayan, Udbhav, Manohar Shetty, Ishaan, Shweta Pandit, Sonali Bhatawdekar, Pritha Mazumdar, Anand Bakshi
-Mere Dil Jigar Se Guzri Hai - Kumar Sanu, Alka Yagnik
-Soldier Soldier Meethi Baaten - Kumar Sanu, Alka Yagnik
-Chaand Taare - Abhijeet, Jatin-Lalit
-Main Koi Aisa Geet Gaoon - Abhijeet, Alka Yagnik
-Paas Woh Aane Lage - Kumar Sanu, Alka Yagnik
-Chura Ke Dil Mera - Kumar Sanu, Alka Yagnik
-Teri Chunnariya - Kumar Sanu, Alka Yagnik
+Falak Tak - Vishal-Shekhar, Udit Narayan, Mahalakshmi Iyer, Kausar Munir
+My Dil Goes Mmmm - Vishal-Shekhar, Shaan, Gayatri Iyer, Jaideep Sahni
+Saaiyaan - Vishal-Shekhar, Vishal Dadlani, Javed Akhtar
+Khudaya Khair - Pritam, Soham Chakraborty, Akriti Kakar, Monali Thakur, Gulzar
+Suno Na Suno Na - Abhijeet
+Tauba Tumhare Ishare - Abhijeet, Alka Yagnik
+Sau Tarah Ke (From "Dishoom") - Jonita Gandhi, Amit Mishra
+Chaahat - Jeet Gannguli, Rahat Fateh Ali Khan, Sayeed Quadri
+Zara Zara - Bombay Jayashri
+Saiyaara - Sohail Sen, Mohit Chauhan, Tarannum Malik Jain, Kausar Munir
 Main Hoon Na - Sonu Nigam, Shreya Ghoshal
+Tumhe Jo Maine Dekha - Abhijeet, Shreya Ghoshal
+Dil Diyan Gallan - Vishal-Shekhar, Atif Aslam, Irshad Kamil
+Ik Vaari Aa - Pritam, Arijit Singh, Amitabh Bhattacharya
+Bulleya - Vishal-Shekhar, Papon, Irshad Kamil
+Laapata - Sohail Sen, KK, Palak Muchhal, Anvita Dutt
+Suniye To - Abhijeet
+Aur Ho - Mohit Chauhan, Alma Ferovic
+Nadaan Parinde - A.R. Rahman, Mohit Chauhan
+Teri Deewani - Kailash Kher, Paresh Kamath, Naresh Kamath
+Tera Chehra (From "Sanam Teri Kasam") - Arijit Singh
+Jab Tak - Armaan Malik, Amaal Mallik, Manoj Muntashir
+Wajah Tum Ho - Armaan Malik, Baman, Manoj Muntashir
+Kuch To Hai - Armaan Malik, Amaal Mallik, Manoj Muntashir
+Jeena Marna - Altamash Faridi, Babli Haque, Sandeep Nath
+Soch Na Sake - Amaal Mallik, Arijit Singh, Tulsi Kumar
+Tumko To Aana Hi Tha - Amaal Mallik, Armaan Malik, Marianne D'Cruz
+Gerua - Pritam, Arijit Singh, Antara Mitra
+Janam Janam - Pritam, Arijit Singh, Antara Mitra
+Aabaad Barbaad - Pritam, Arijit Singh, Sandeep Shrivastava
+Mere Bina - Pritam, Nikhil D'Souza
+Channa Mereya (From "Ae Dil Hai Mushkil") - Pritam, Arijit Singh
+Hawayein (From "Jab Harry Met Sejal") - Pritam, Arijit Singh
+Main Rang Sharbaton Ka (From "Phata Poster Nikhla Hero") - Atif Aslam, Chinmayi, Pritam
+Bulleya (From "Ae Dil Hai Mushkil") - Pritam, Amit Mishra, Shilpa Rao
+Ae Dil Hai Mushkil Title Track (From "Ae Dil Hai Mushkil") - Pritam, Arijit Singh
+In Dino - Pritam, Soham, Sayeed Quadri
+Twist - Neeraj Shridhar, Pritam
+Main Agar (From "Tubelight") - Pritam, Atif Aslam
+Saawali Si Raat - Pritam, Arijit Singh
+Tera Deedar Hua (From "Jannat 2") - Pritam, Anupam Amod, Rahat Fateh Ali Khan
+Ajj Din Chadheya - Rahat Fateh Ali Khan, Pritam
+Tujhe Sochta Hoon - Pritam, KK, Sayeed Quadri
+Be Intehaan (From "Race 2") - Atif Aslam, Sunidhi Chauhan
+Kyon - Pritam, Papon, Sunidhi Chauhan
+Beech Beech Mein (From "Jab Harry Met Sejal") - Pritam, Arijit Singh, Shalmali Kholgade, Shefali Alvares
+Aashiyan - Pritam, Shreya Ghoshal, Nikhil Paul George
+Mileya Mileya - Rekha Bhardwaj, Jigar Saraiya, Priya Andrews
+Shukran Allah - Salim–Sulaiman, Sonu Nigam, Shreya Ghoshal, Salim Merchant
+Jaise Mera Tu - Arijit Singh, Priya Saraiya
+Achha Lagta Hai - Shankar-Ehsaan-Loy, Mohit Chauhan, Shreya Ghoshal, Neuman Pinto
+Kurbaan Hua - Salim–Sulaiman, Vishal Dadlani
+Saware - Pritam, Arijit Singh
+Jaane Kyon Log Pyar - Udit Narayan, Alka Yagnik
+Dilko Tumse Pyar Hua - Roop Kumar Rathod
+Khushamdeed - Sachin-Jigar, Shreya Ghoshal
+Ajab Si - KK, Vishal-Shekhar, Vishal Dadlani
+Main Agar Kahoon - Sonu Nigam, Shreya Ghoshal, Vishal-Shekhar, Javed Akhtar
+Kaise Mujhe - A.R. Rahman, Benny Dayal, Shreya Ghoshal, Prasoon Joshi
+Maula Mere Maula - Roop Kumar Rathod, Sayeed Quadri
+Sawan Aaya Hai - Tony Kakkar, Arijit Singh
+Kabhi Jo Baadal Barse - Arijit Singh, Shaarib Toshi, Turaz, Azeem Shirazi
+Tu Chahiye - Pritam, Atif Aslam, Amitabh Bhattacharya
+Sachi Muchi - Vishal-Shekhar, Mohit Chauhan, Harshdeep Kaur, Irshad Kamil
+Inn Lamhon Ke Daaman Mein - A.R. Rahman, Sonu Nigam, Madhushree
+Such Keh Raha Hai - KK
+Tumhi Dekho Naa - Shankar-Ehsaan-Loy, Sonu Nigam, Alka Yagnik
+Tere Liye - Madan Mohan, Lata Mangeshkar, Roop Kumar Rathod, Javed Akhtar
+Zindagi Kuch Toh Bata - Pritam, Rahat Fateh Ali Khan, Rekha Bhardwaj, Neelesh Misra
+Kuch To Hua Hai - Shankar-Ehsaan-Loy, Alka Yagnik, Shaan
+Soniye - KK, Sunidhi Chauhan
+Teri Ore - Pritam, Rahat Fateh Ali Khan, Shreya Ghoshal, Mayur Puri
+Haan Tu Hain - Pritam, KK, Sayeed Quadri
+Radha Kaise Na Jale - Asha Bhosle, Udit Narayan, Vaishali Samant, A.R. Rahman
+Dua Karo (From "Street Dancer 3D") - Sachin-Jigar, Arijit Singh, Bohemia
+Afeemi - Sachin-Jigar, Sanah Moidutty, Jigar Saraiya, Kausar Munir
+Haareya - Sachin-Jigar, Arijit Singh, Priya Saraiya
+Hoor - Sachin-Jigar, Atif Aslam
+Khuda Haafiz (From "The Body") - Arko, Arijit Singh
+Bhage Re Mann - Sunidhi Chauhan
+Phir Le Aya Dil - Reprise - Pritam, Arijit Singh, Sayeed Quadri
+Bheegi Si Bhaagi Si - Pritam, Mohit Chauhan, Antara Mitra
+Kabhi Neem Neem - Madhushree, A.R. Rahman
+Tu Muskura - Alka Yagnik, Javed Ali
+Chand Sifarish - Jatin-Lalit, Shaan, Kailash Kher, Prasoon Joshi
+Rehnaa Hai Tere Dil Mein - Sonu Nigam, Kavita Krishnamurthy
+Bolo Bolo - Shaan
+Rehna Tu - A.R. Rahman, Prasoon Joshi
+Humdard - Arijit Singh, Mithoon
+Jeena Jeena (From "Badlapur") - Atif Aslam
+Hosanna - A.R. Rahman, Leon D'souza, Suzanne D'Mello
+Maahi Ve - A.R. Rahman
+Hawayein - Pritam, Arijit Singh
+Patakha Guddi - Sultana, Jyoti Nooran
+Voh Dekhnay Mein - Ali Zafar
+Main Jahaan Rahoon (From "Namastey London") - Rahat Fateh Ali Khan
+Akele Akele - Gaurav Dagaonkar
+Bekarar Karke - Gaurav Dagaonkar, Hemant Kumar
+Maula Maula - Kunal Ganjawala, Richa Sharma
+Rait Zara Si - Arijit Singh, Shashaa Tirupati, A.R. Rahman, Irshad Kamil
+Little Little - Dhanush, Hiral Viradia, A.R. Rahman, Irshad Kamil
+Yun Hi - Mohit Chauhan, Krsna Solo, Raj Shekhar
+Naina - Sona Mohapatra, Armaan Malik
+Darkhaast - Mithoon, Arijit Singh, Sunidhi Chauhan, Sayeed Quadri
+Saibo - Sachin-Jigar, Shreya Ghoshal, Tochi Raina
+Raabta (Kehte Hain Khuda Ne) - Pritam, Shreya Ghoshal, Arijit Singh
+Kaise Bataaoon - KK, Sonal Chauhan
+Mere Naam Tu (From "Zero") - Abhay Jodhpurkar, Ajay-Atul
+tere bina - Zaeden
+Naina - Vishal-Shekhar, Kamal Khan, Neeti Mohan
 Tumse Milke Dil Ka - Sonu Nigam, Sabri Brothers
-Hadh Kardi Aapne - Udit Narayan, Kavita Krishnamurthy
-Pyar Ishq Aur Mohabbat - Alka Yagnik, Udit Narayan
-Chand Ho - Alka Yagnik, Sonu Nigam
+Tere Hoke Rehengay - Arijit Singh
+Bol Do Na Zara - Armaan Malik, Amaal Mallik, Rashmi Virag
+Lo Maan Liya - Arijit Singh
+Ishq Bulaava - Vishal-Shekhar, Sanam Puri, Shipra Goyal
+Bol Na Halke Halke - Shankar-Ehsaan-Loy, Rahat Fateh Ali Khan, Mahalakshmi Iyer, Gulzar
+Tera Rastaa Chhodoon Na - Vishal-Shekhar, Amitabh Bhattacharya, Anusha Mani
+Raataan Lambiyan (From "Shershaah") - Tanishk Bagchi, Jubin Nautiyal, Asees Kaur
+Raanjhanaa (From "Raanjhanaa") - A.R. Rahman, Jaswinder Singh, Shiraz Uppal
+Piya Milenge (From "Raanjhanaa") - A.R. Rahman, Sukhwinder Singh, KMMC Sufi Ensemble
+Tu Mun Shudi (From "Raanjhanaa") - A.R. Rahman, Rabbi
+Ay Sakhi (From "Raanjhanaa") - A.R. Rahman, Madhushree, Chinmayi, Vaishali Samant, Aanchal Sethi
+Nazar Laaye (From "Raanjhanaa") - Reprise - A.R. Rahman, Rashid Ali, Neeti Mohan
+Agar Tum Saath Ho - Alka Yagnik, Arijit Singh
+Yoon Shabnami - Monty Sharma, Parthiv Gohil
+Mujhe Pyaar Pyaar Hai (From "Bhoot Police") - Sachin-Jigar, Armaan Malik, Shreya Ghoshal, Priya Saraiya
+Haule Haule - Salim–Sulaiman, Sukhwinder Singh, Jaideep Sahni
+Tujh Mein Rab Dikhta Hai - Salim–Sulaiman, Roop Kumar Rathod, Jaideep Sahni
+Saiyyan - Kailash Kher, Paresh Kamath, Naresh Kamath
+Saaiyaan - Salim–Sulaiman, Rahat Fateh Ali Khan
+Masakali - Mohit Chauhan, A.R. Rahman, Prasoon Joshi
+Sadka - Vishal-Shekhar, Suraj Jagan, Mahalakshmi Iyer
+Guzarish - A.R. Rahman, Javed Ali, Prasoon Joshi
+Behti Hawa Sa Tha Woh - Shaan, Shantanu Moitra
+Aaoge Jab Tum - Rashid Khan, Sandesh Shandilya, Faaiz Anwar
+Kholo Kholo - Raman Mahadevan, Shankar-Ehsaan-Loy, Prasoon Joshi
+Taare Zameen Par - Shankar Mahadevan, Dominique, Vivieanne Pocha, Shankar-Ehsaan-Loy, Prasoon Joshi
+Subhanallah - Pritam, Sreerama Chandra, Shilpa Rao, Amitabh Bhattacharya
+Sawaar Loon - Monali Thakur, Amit Trivedi
+Dil Bechara - A.R. Rahman
+Tu Hai - A.R. Rahman, Sanah Moidutty
+Sapna Jahan (From "Brothers") - Ajay-Atul, Sonu Nigam, Neeti Mohan
+Intezaar - Arijit Singh, Mithoon, Asees Kaur
+Ali Maula - Salim–Sulaiman, Salim Merchant
+Salaam-E-Ishq - Sonu Nigam, Shreya Ghoshal, Kunal Ganjawala, Sadhana Sargam, Shankar Mahadevan
+Ajj Din Chadheya (From "Love Aaj Kal ") - Rahat Fateh Ali Khan
+Hum Tum - Jatin-Lalit, Alka Yagnik, Babul Supriyo, Prasoon Joshi
+Ishq Hua - Salim–Sulaiman, Sonu Nigam, Shreya Ghoshal, Jaideep Sahni
+Saathiya - A.R. Rahman, Sonu Nigam, Gulzar
+Mitwa - Shankar-Ehsaan-Loy, Shankar Mahadevan, Caralisa Monteiro, Shafqat Amanat Ali
+Woh Lamhe Woh Baatein - Atif Aslam
+Dholna - Uttam Singh, Lata Mangeshkar, Udit Narayan, Anand Bakshi
+Aadat - Atif Aslam
+Dekho Na - Jatin-Lalit, Sonu Nigam, Sunidhi Chauhan, Prasoon Joshi
+Sun Zara - Sonu Nigam, Adnan Sami, Sameer Anjaan
+Aa Bhi Jaa Sanam - Sachin Gupta, Atif Aslam, Sameer Anjaan
+Aa Bhi Jaa Tu Kahin Se - Sonu Nigam
+O Mere Khuda - Sachin Gupta, Atif Aslam, Garima Jhingon, Sameer Anjaan
+Tere Liye - Sachin Gupta, Atif Aslam, Shreya Ghoshal, Sameer Anjaan
+O Khuda - Amaal Mallik, Palak Muchhal, Kumaar
+Khoya Khoya - Mohit Chauhan, Priya Saraiya, Sachin-Jigar, Niranjan Iyengar
+Tu Mila To Haina (From "De De Pyaar De") - Arijit Singh, Kunaal Vermaa, Amaal Mallik
+Main Kya Karoon - Nikhil Paul George, Pritam
+Jeena Jeena (From "Badlapur") - Atif Aslam
+Tujhe Kitna Chahne Lage - Arijit Singh, Mithoon
+Tu Jo Mila (Reprise) - Pritam, Papon, Kausar Munir
+Ae Zindagi Gale Laga Le - Take, 1 - Ilaiyaraaja, Amit Trivedi, Arijit Singh
+Sooraj Ki Baahon Mein - Dominique Cerejo, Clinton Cerejo, Loy Mendonsa
+Sham - Amit Trivedi, Nikhil D'Souza, Neuman Pinto
+Ye Tumhari Meri Baatein - Dominique
+Rang Jo Lagyo - Sachin-Jigar, Atif Aslam, Shreya Ghoshal
+Samjhawan - Jawad Ahmad, Shaarib Toshi, Arijit Singh, Shreya Ghoshal
+Musafir (From "Sweetiee Weds Nri") - Palash Muchhal, Atif Aslam, Palak Muchhal
+O Saathi - Atif Aslam, Arko
+Laung Da Lashkara - Mahalakshmi Iyer, Hard Kaur, Jassi
+Paniyon Sa - Tulsi Kumar, Atif Aslam, Rochak Kohli, Kumaar
+Main Rang Sharbaton Ka - Atif Aslam, Chinmayi Sripaada, Pritam
+Be Intehaan - Pritam, Atif Aslam, Sunidhi Chauhan, Mayur Puri
+Kuch Is Tarah - Atif Aslam, Mithoon
+Piya O Re Piya - Sachin-Jigar, Atif Aslam, Shreya Ghoshal
+Jeene Laga Hoon - Sachin-Jigar, Atif Aslam, Shreya Ghoshal
+Dil Meri Na Sune - Atif Aslam, Himesh Reshammiya, Manoj Muntashir
+Tera Hua (From "Loveyatri") - Atif Aslam, Tanishk Bagchi
+Mar Jaayen - Mithoon, Atif Aslam, Sayeed Quadri
+Hona Tha Pyar - Atif Aslam, Hadiqa Kiani
+Pareshaan - Amit Trivedi, Shalmali Kholgade, Kausar Munir
+Nai Lagda - Vishal Mishra, Asees Kaur
+Laila (From "Notebook") - Dhvani Bhanushali, Vishal Mishra
+Soniyo (From "RAAZ - The Mystery Continues") - Raju Singh, Sonu Nigam, Shreya Ghoshal
+Tu Meri Dost Hain - Benny Dayal, Shreya Ghoshal
+Kuchh Khaas - Mohit Chauhan, Neha Bhasin
+O Re Piya - Salim–Sulaiman, Rahat Fateh Ali Khan, Jaideep Sahni
+You Get Me Rockin & Reeling - Pritam, Neeraj Shridhar, Sayeed Quadri
+Chori Chori - Alka Yagnik, Sonu Nigam, Adnan Sami, Sameer Anjaan
+Saiyaan Re - Shilpa, Shankar Mahadevan, Loy Mendonsa
+Dil Kya Kare - Adnan Sami
+Ya Rabba - Kailash Kher
+Mera Dil - Shaan, Nihira
+Tere Naina - Shankar-Ehsaan-Loy, Shafqat Amanat Ali
+Khaabon Ke Parinday - Alyssa Mendonsa, Mohit Chauhan
+Ik Junoon (Paint It Red) - Vishal Dadlani
+Mast Magan - Arijit Singh, Chinmayi, Shankar-Ehsaan-Loy, Amitabh Bhattacharya
+Offo - Aditi Singh Sharma, Amitabh Bhattacharya, Shankar-Ehsaan-Loy
+Sajde - Shankar-Ehsaan-Loy, Arijit Singh, Nihira Joshi, Gulzar
+Rola Pe Gaya - Mahalakshmi Iyer, Hard Kaur, Shankar Mahadevan, Earl Edgar, Master Saleem
+Oh Girl You're Mine……. - Tarun Sagar, Alyssa Mendonsa, Loy Mendonsa, Shankar-Ehsaan-Loy, Sameer Anjaan
+Hey Ya ! - Clinton Cerejo, Shankar Mahadevan, Loy Mendonsa
+Sapnon Se Bhare Naina - Shankar Mahadevan, Shankar-Ehsaan-Loy, Javed Akhtar
+Uff Teri Adaa - Shankar Mahadevan, Alyssa Mendonsa
+Jhoom Barabar Jhoom - Shankar-Ehsaan-Loy, KK, Sukhwinder Singh, Mahalakshmi Iyer, Shankar Mahadevan, Gulzar
+Chup Chup Ke - Shankar-Ehsaan-Loy, Sonu Nigam, Mahalakshmi Iyer, Gulzar
+Agar Main Kahoon - Shankar-Ehsaan-Loy, Alka Yagnik, Udit Narayan
+Achchi Lagti Ho - Udit Narayan, Kavita Krishnamurthy
+Tumhe Aaj Maine Jo Dekha - Shankar Mahadevan, Sujata Bhattacharya
+Kuch Naa Kaho - Shaan, Sadhana Sargam
+Sajde - Pritam, KK, Sunidhi Chauhan
+Anjaana Anjaani - Vishal-Shekhar, Vishal Dadlani, Shilpa Rao
+Aas Paas Khuda - Vishal-Shekhar, Rahat Fateh Ali Khan
+Tera Naam Japdi Phiran - Javed Bashir, Nikhil D'Souza, Shefali Alvares, Pritam
+Bin Tere - Vishal-Shekhar, Shafqat Amanat Ali, Sunidhi Chauhan
+Tere Liye - Mannan Shaah, Atif Aslam, Akanksha Bhandari
+Tera Naam Doon (From "Entertainment") - Sachin-Jigar, Atif Aslam, Shalmali Kholgade, Priya Saraiya
+Tum Jo Aaye - Pritam, Tulsi Kumar, Rahat Fateh Ali Khan, Irshad Kamil
+I Love You - Pritam, Ash King, Clinton Cerejo
+Ishq Mubarak - Arijit Singh, Ankit Tiwari, Manoj Muntashir
+Saadi Galli Aaja (From "Nautanki Saala !") - Ayushmann Khurrana, Neeti Mohan
+Befikra - Meet Bros., Aditi Singh Sharma, Natalie Ram, Thomson Andrews, Keshia Braganza, Gwen Dias, Ryan Dias, Kumaar
+Tere Ho Ke Rahenge - Arijit Singh
+Teri Khushboo - Male - Jeet Gannguli, Arijit Singh, Rashmi Virag
+Deewana Kar Raha Hai - Javed Ali
+Tu Mohabbat Hai - Sachin-Jigar, Atif Aslam, Monali Thakur, Priya Saraiya
+Khuda Jaane - Vishal-Shekhar, KK, Shilpa Rao, Anvita Dutt Guptan
+Suno Aisha - Amit Trivedi, Nakash Aziz, Ash King
+Woh Kisna Hai - Sukhwinder Singh, Ayesha Darbar, S. Shailaja
+Pyar Ho (From "Munna Michael") - Vishal Mishra, Sunidhi Chauhan
+Barbaadiyan - Sachet Tandon, Nikhita Gandhi, Madhubanti Bagchi, Sachin-Jigar
+Mann Ki Lagan - Rahat Fateh Ali Khan
+Aye Khuda - Salim Merchant
+Itni Si Baat Hain (From "Azhar") - Pritam, Arijit Singh, Antara Mitra, Manoj Yadav
+Jiya Dhadak Dhadak Jaye - Rahat Fateh Ali Khan
+Dil Keh Raha Hai - Kunal Ganjawala, Himesh Reshammiya, Sameer Anjaan
+Rangisari (From "Jugjugg Jeeyo") - Kanishk Seth, Kavita Seth
+Manike (From "Thank God") - Yohani, Jubin Nautiyal, Tanishk Bagchi, Rashmi Virag, Surya Ragunaathan
+Dildaara (Stand By Me) - Vishal-Shekhar, Shafqat Amanat Ali, Kumaar
+Kaise Hua (From "Kabir Singh") - Vishal Mishra, Manoj Muntashir
+Malang (Title Track) [From "Malang - Unleash The Madness"] - Ved Sharma, Kunaal Vermaa
+Mann Mera - Gajendra Verma
+Tu Jo Mila (From "Bajrangi Bhaijaan") - Pritam, KK
+Awari - Adnan Dhool, Momina Mustehsan, Rabi Ahmed
+Zaroorat (From "Ek Villain") - Mustafa Zahid
+Milne Hai Mujhse Aayi (From "Aashiqui 2") - Arijit Singh
+Humnava Mere - Jubin Nautiyal, Rocky - Shiv, Manoj Muntashir, Rocky Khanna
+Pal - Javed-Mohsin, Arijit Singh, Shreya Ghoshal, Kunaal Vermaa, Prashant Ingole
+Chahun Main Ya Naa (From "Aashiqui 2") - Palak Muchhal, Arijit Singh
+Tum Hi Ho (From "Aashiqui 2") - Arijit Singh
+Tujh Mein Rab Dikhta Hai - II - Salim–Sulaiman, Shreya Ghoshal, Jaideep Sahni
+Pehla Pyaar - Armaan Malik, Vishal Mishra, Irshad Kamil
+Mere Liye Tum Kaafi Ho (From "Shubh Mangal Zyada Saavdhan") - Ayushmann Khurrana, Tanishk-Vayu
+Toh Phir Aao - Mustafa Zahid
+Sau Tarah Ke - Pritam, Jonita Gandhi, Amit Mishra, Kumaar, Ashish Pandit
+Nashe Si Chadh Gayi - Vishal-Shekhar, Arijit Singh, Caralisa Monteiro, Jaideep Sahni
+Deva Deva (From "Brahmastra") - Pritam, Arijit Singh, Amitabh Bhattacharya, Jonita Gandhi
+Aashiqui Aa Gayi - Mithoon, Arijit Singh
+Rabba Main Toh Mar Gaya Oye - Pritam, Shahid Mallya
+Mukhtasar - Sajid-Wajid, Wajid, Prasoon Joshi
+Ay Hairathe - A.R. Rahman, Hariharan, Alka Yagnik, Mohammed Aslam
+Zehnaseeb - Vishal-Shekhar, Chinmayi, Shekhar Ravjiani
+Chaleya (From "Jawan") - Anirudh Ravichander, Arijit Singh, Shilpa Rao, Kumaar
+Heeriye (feat. Arijit Singh) - Jasleen Royal, Arijit Singh, Dulquer Salmaan
+Ve Kamleya (From "Rocky Aur Rani Kii Prem Kahaani") - Pritam, Arijit Singh, Shreya Ghoshal, Shadab Faridi, Altamash Faridi, Amitabh Bhattacharya
+O Bedardeya (From "Tu Jhoothi Main Makkaar") - Pritam, Arijit Singh, Amitabh Bhattacharya
+Janiye (from the Netflix Film "Chor Nikal Ke Bhaga") - Vishal Mishra, Rashmeet Kaur
